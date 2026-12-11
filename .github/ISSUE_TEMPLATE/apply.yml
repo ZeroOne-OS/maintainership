@@ -1,0 +1,103 @@
+name: Apply for maintainership
+description: Maintain ZeroOne OS officially for a device.
+title: "[Apply] <device name> (<codename>)"
+labels: ["application", "review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [maintainer guide](https://zeroone-os.github.io/website/wiki/maintainers/) first. Apply when your
+        device already boots ZeroOne OS from your own build, with SELinux enforcing.
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Marketing name and model numbers
+      placeholder: POCO F7 (25053PC47G, 25053PC47I)
+    validations:
+      required: true
+  - type: input
+    id: codename
+    attributes:
+      label: Codename
+      description: As in lunch lineage_<codename>
+      placeholder: onyx
+    validations:
+      required: true
+  - type: input
+    id: soc
+    attributes:
+      label: SoC
+      placeholder: Snapdragon 8s Gen 4 (SM8735)
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Device sources
+      description: |
+        Links to the device tree, vendor tree, kernel and anything else your build syncs (with branches).
+        They move to the ZeroOne-OS org when you are accepted; your history is kept.
+      placeholder: |
+        Device tree: https://github.com/you/android_device_vendor_codename (lineage-24.0)
+        Vendor:      https://github.com/you/proprietary_vendor_vendor_codename
+        Kernel:      https://github.com/you/android_kernel_vendor_soc
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Build proof
+      description: |
+        Your ZeroOne OS build running on the device: a screenshot of Settings → About phone, and the output of
+        `adb shell getenforce` and `adb shell getprop ro.zeroone.version`. A download link of the build helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      description: Tick only what you tested on your build.
+      options:
+        - label: Calls, SMS and mobile data
+        - label: VoLTE
+        - label: Wi-Fi and hotspot
+        - label: Bluetooth (calls and audio)
+        - label: Cameras (photo and video)
+        - label: Fingerprint
+        - label: GPS
+        - label: Speakers, microphone and headset
+        - label: Updating from the previous build keeps data
+  - type: textarea
+    id: issues
+    attributes:
+      label: Known issues
+      description: What is broken or missing on your build, and since when.
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Experience
+      description: Devices or ROMs you built or maintained before, with links.
+  - type: input
+    id: telegram
+    attributes:
+      label: Telegram
+      description: For the maintainers group
+      placeholder: "@you"
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I own the device and will test every build I release on it.
+          required: true
+        - label: Official builds are SELinux enforcing, signed with the device's ZeroOne keys, and built with build-zeroone.sh.
+          required: true
+        - label: I keep the signing keys private and tell the owner at once if they may have leaked.
+          required: true
+        - label: I credit the authors of what I take from other projects, and keep their licenses.
+          required: true

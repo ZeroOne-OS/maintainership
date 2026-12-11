@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Maintainer guide
+    url: https://zeroone-os.github.io/website/wiki/maintainers/
+    about: What a maintainer sets up, and how official builds are made.
+  - name: Telegram group
+    url: https://t.me/onlydev_group
+    about: Questions before you apply.

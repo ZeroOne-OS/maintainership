@@ -1,0 +1,36 @@
+# ZeroOne OS maintainership
+
+Want ZeroOne OS to be official for your device? Apply here.
+
+**[Apply →](https://github.com/ZeroOne-OS/maintainership/issues/new?template=apply.yml)**
+
+## Before you apply
+
+- You own the device, and it already boots ZeroOne OS from your own build (see
+  [Build ZeroOne OS](https://zeroone-os.github.io/website/wiki/build/) and
+  [Bring up a device](https://zeroone-os.github.io/website/wiki/device-bringup/)).
+- SELinux is enforcing. Calls, data, Wi-Fi, Bluetooth, cameras and fingerprint work.
+- Your device sources are public, with their history.
+- Read the [maintainer guide](https://zeroone-os.github.io/website/wiki/maintainers/): it lists everything an
+  official device sets up.
+
+## What happens
+
+| Step | Who | What |
+|---|---|---|
+| 1. Apply | You | Open an issue with the form. It gets the `review` label |
+| 2. Review | ZeroOne | Your sources and build are checked. Questions come as comments |
+| 3. Accepted | ZeroOne | Label `accepted`. You are invited to the ZeroOne-OS org, team `device-<codename>` |
+| 4. Repos | You | Your device repos move to the org (you keep Maintain on them). Branch `<codename>-17` |
+| 5. Build | You | The private `maintainer_<codename>` repo has the build script and your device's signing keys |
+| 6. Release | You | An official build, and a pull request to [ZeroOne-OS/OTA](https://github.com/ZeroOne-OS/OTA) |
+
+A declined application gets the reasons in the issue. You can apply again when they are fixed.
+
+## Staying official
+
+- Release at least once a month, tested on your own device.
+- Official builds are made with `build-zeroone.sh` from your private repo: enforcing, signed with
+  the device's keys.
+- A maintainer who stops releasing for two months, or breaks these rules, loses the official
+  status. The device repos stay in the org for the next maintainer.
