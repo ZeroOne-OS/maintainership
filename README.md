@@ -38,7 +38,8 @@ A declined application gets the reasons in the issue. You can apply again when t
 | Device tree, vendor tree | Required | Your choice |
 
 - Official builds use the device repos in the org, never a copy somewhere else.
-- The project lead has full access to every device repo, to review it at any time.
+- The project lead has full access to every device repo, to review it at any time. Maintainers of other devices cannot
+  open your private repos.
 - Private or not: keep the git history, the original authors and their licenses.
 
 ## Staying official
@@ -47,4 +48,13 @@ A declined application gets the reasons in the issue. You can apply again when t
 - Official builds are made with `build-zeroone.sh` from your private repo: enforcing, signed with
   the device's keys.
 - A maintainer who stops releasing for two months, or breaks these rules, loses the official
-  status. The device repos stay in the org for the next maintainer.
+  status.
+
+## Stepping down
+
+You can stop at any time. Please tell us about 30 days before if you can, so that users are not left hanging.
+
+- **Private device and vendor trees are yours**: we transfer them back to you or delete them, whichever you prefer.
+- **The kernel and the other public repos stay** in the org. The GPL covers builds that were already shared, and the next
+  maintainer can go on from there.
+- The signing keys stay with ZeroOne, so that a new maintainer can update the same phones.
