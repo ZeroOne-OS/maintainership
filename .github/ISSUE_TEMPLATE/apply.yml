@@ -37,7 +37,7 @@ body:
       label: Device sources
       description: |
         Links to the device tree, vendor tree, kernel and anything else your build syncs (with branches).
-        They move to the ZeroOne-OS org when you are accepted, private ones too; your history is kept.
+        They move to the ZeroOne-OS-Devices org when you are accepted, private ones too; your history is kept.
         The kernel must be public. If your device tree or vendor tree is private, say so here and invite
         `fakhrads` to it for the review.
       placeholder: |
@@ -101,7 +101,7 @@ body:
           required: true
         - label: I keep the signing keys private and tell the owner at once if they may have leaked.
           required: true
-        - label: My device repos live in the ZeroOne-OS org, the kernel is public, and the project lead has full access to all of them.
+        - label: My device repos live in the ZeroOne-OS-Devices org, the kernel is public, and the project lead has full access to all of them.
           required: true
         - label: I credit the authors of what I take from other projects, and keep their licenses.
           required: true

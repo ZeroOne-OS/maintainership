@@ -23,7 +23,7 @@ Want ZeroOne OS to be official for your device? Apply here.
 |---|---|---|
 | 1. Apply | You | Open an issue with the form. It gets the `review` label |
 | 2. Review | ZeroOne | Your sources and build are checked. Questions come as comments |
-| 3. Accepted | ZeroOne | Label `accepted`. You are invited to the ZeroOne-OS org, team `device-<codename>` |
+| 3. Accepted | ZeroOne | Label `accepted`. You are invited to the `ZeroOne-OS-Devices` org, team `device-<codename>` |
 | 4. Repos | You | Your device repos move to the org, private ones too (you keep Maintain on them). Branch `<codename>-17` |
 | 5. Build | You | The private `maintainer_<codename>` repo has the build script and your device's signing keys |
 | 6. Release | You | An official build, and a pull request to [ZeroOne-OS/OTA](https://github.com/ZeroOne-OS/OTA) |
@@ -32,7 +32,7 @@ A declined application gets the reasons in the issue. You can apply again when t
 
 ## Public or private
 
-| Repo | In the ZeroOne-OS org | Public |
+| Repo | In the ZeroOne-OS-Devices org | Public |
 |---|---|---|
 | Kernel, kernel modules and anything else under the GPL | Required | Required |
 | Device tree, vendor tree | Required | Your choice |
